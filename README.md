@@ -12,6 +12,12 @@
 ⚠️ ПРЕДУПРЕЖДЕНИЕ: это не «первый треугольник», кода надо будет писать побольше, рассчитывайте на 2-3к строк. Также задача будет немного подталкивать использовать современный функционал Vulkan. К некоторым расширениям будет дан псевдокод о его пользовании (детали можете подчеркнуть из спецификации). Рассматривайте этот челендж, как способ проверить себя и при этом чему-то научиться (ты проверяешь, как быстро ты адаптируешься на быстро изменчивый мир компьютерной графики) 
 
 ## Требования 
+
+Можно пользоваться только следующими ресурсами:
+* Vulkan specification https://registry.khronos.org/vulkan/specs/latest/html/vkspec.html or https://registry.khronos.org/vulkan/specs/latest/pdf/vkspec.pdf
+* GLSL specification https://docs.vulkan.org/glsl/latest/index.html or https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.pdf
+* Sync help https://github.com/KhronosGroup/Vulkan-Docs/wiki/Synchronization-Examples
+
 Требования сцены:
 * 1000 кубиков
 * Один вызов отрисовки
